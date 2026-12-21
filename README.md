@@ -118,4 +118,8 @@ composer test
 
 Voir [l'audit de sécurité](./SECURITY_AUDIT.md) pour l'état détaillé des protections et les recommandations Turnstile, Cloudflare et CodeIgniter.
 
+## Licence
+
+Ce projet est sous licence [MIT](./LICENSE). Vous êtes libre de l'utiliser, de le copier, de le modifier, de le diffuser et de le vendre, sous réserve d'inclure la notice de copyright et la permission dans toutes les copies ou parties substantielles du logiciel.
+
 Une application peut être hébergée comme webapp sur un serveur PHP; le développement local nécessite simplement les deux processus ci-dessus. Ces mesures réduisent les risques mais ne remplacent pas HTTPS, les sauvegardes, la gestion des secrets ni les mises à jour régulières.
