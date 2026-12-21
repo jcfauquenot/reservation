@@ -1,0 +1,161 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    background: #f2f6f5;
+    color: #172a35;
+    font-family: Arial, Helvetica, sans-serif;
+    line-height: 1.6;
+}
+
+.email-background {
+    width: 100%;
+    background: #f2f6f5;
+    padding: 32px 12px;
+}
+
+.email-card {
+    width: 100%;
+    max-width: 600px;
+    overflow: hidden;
+    border: 1px solid #dce6e4;
+    border-radius: 16px;
+    background: #ffffff;
+}
+
+.email-header {
+    padding: 24px 32px;
+    background: #08745d;
+    color: #ffffff;
+}
+
+.email-brand {
+    color: #ffffff;
+    font-size: 15px;
+    font-weight: 700;
+    letter-spacing: 0.02em;
+}
+
+.email-content {
+    padding: 32px;
+}
+
+.email-eyebrow {
+    margin: 0 0 8px;
+    color: #08745d;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+}
+
+.email-title {
+    margin: 0 0 20px;
+    color: #172a35;
+    font-size: 26px;
+    line-height: 1.25;
+}
+
+.email-content p {
+    margin: 0 0 16px;
+}
+
+.email-lead {
+    color: #435b64;
+}
+
+.appointment-card {
+    width: 100%;
+    margin: 24px 0;
+    border: 1px solid #dce6e4;
+    border-radius: 12px;
+    background: #f7faf9;
+}
+
+.appointment-card td {
+    padding: 10px 16px;
+    border-bottom: 1px solid #e8efed;
+}
+
+.appointment-card tr:last-child td {
+    border-bottom: 0;
+}
+
+.appointment-label {
+    width: 34%;
+    color: #647780;
+    font-size: 13px;
+}
+
+.appointment-value {
+    color: #172a35;
+    font-size: 14px;
+    font-weight: 700;
+}
+
+.email-button-wrap {
+    margin: 24px 0;
+}
+
+.email-button {
+    display: inline-block;
+    border-radius: 8px;
+    background: #08745d;
+    padding: 12px 18px;
+    color: #ffffff !important;
+    font-size: 14px;
+    font-weight: 700;
+    text-decoration: none;
+}
+
+.email-link-help {
+    color: #647780;
+    font-size: 12px;
+}
+
+.email-link {
+    color: #08745d;
+    overflow-wrap: anywhere;
+}
+
+.email-cancellation-note {
+    border-left: 3px solid #b4233b;
+    padding: 4px 0 4px 14px;
+    color: #435b64;
+}
+
+.email-footer {
+    border-top: 1px solid #e8efed;
+    padding: 20px 32px 24px;
+    color: #647780;
+    font-size: 12px;
+}
+
+.email-footer p {
+    margin: 0 0 6px;
+}
+
+@media only screen and (max-width: 600px) {
+    .email-background {
+        padding: 12px 8px;
+    }
+
+    .email-header {
+        padding: 20px 22px;
+    }
+
+    .email-content {
+        padding: 24px 22px;
+    }
+
+    .email-title {
+        font-size: 22px;
+    }
+
+    .email-footer {
+        padding: 18px 22px;
+    }
+}

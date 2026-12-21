@@ -1,0 +1,19 @@
+# Local environment files and secrets
+**/.env
+!**/.env.example
+
+# Installed dependencies
+**/node_modules/
+backend/vendor/
+
+# Local database files
+backend/*.db
+backend/*.db-*
+backend/*.sqlite
+backend/*.sqlite-*
+
+# Generated frontend build (the deployable build is in backend/public)
+frontend/dist/
+
+# Operating system files
+.DS_Store
