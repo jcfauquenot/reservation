@@ -1,5 +1,8 @@
 @import "tailwindcss";
+@import "preline/theme.css";
 @import "react-day-picker/style.css";
+
+@source "../node_modules/preline/dist/*.js";
 
 :root {
     color-scheme: light;
@@ -12,6 +15,8 @@
     --primary: #08745d;
     --primary-hover: #075b4a;
     --primary-soft: #e7f4ef;
+    --warning: #a35b00;
+    --warning-soft: #fff4e5;
     --danger: #b4233b;
     --danger-soft: #fff0f2;
     --radius-card: 1.25rem;
@@ -108,11 +113,85 @@
     gap: 1.25rem;
 }
 
+.admin-email {
+    color: #4b596a;
+    font-size: 0.875rem;
+    overflow-wrap: anywhere;
+}
+
+.admin-logout {
+    flex-shrink: 0;
+    border: 1px solid var(--line);
+    border-radius: 1.5rem;
+    background: var(--surface);
+    box-shadow: var(--shadow-card);
+    color: var(--ink);
+    cursor: pointer;
+    font-size: 0.875rem;
+    font-weight: 650;
+    font-family: inherit;
+    padding: 0.75rem clamp(1rem, 2.5vw, 2rem);
+}
+
+.admin-logout:hover {
+    background: var(--surface-soft);
+}
+
+.admin-page button:not(:disabled) {
+    transition: background-color 150ms ease, border-color 150ms ease, color 150ms ease;
+}
+
+.admin-page .calendar-action-buttons button {
+    min-height: 1.75rem;
+    padding: 0.25rem 0.4rem;
+    font-size: 0.7rem;
+    line-height: 1.2;
+}
+
+.admin-page button:hover:not(:disabled) {
+    background-color: var(--primary-soft);
+    border-color: var(--primary);
+    color: var(--primary);
+}
+
+.admin-page button.admin-action-confirm:hover:not(:disabled) {
+    background-color: var(--primary);
+    border-color: var(--primary);
+    color: white;
+}
+
+.admin-page button.admin-action-cancel:hover:not(:disabled) {
+    background-color: var(--warning-soft);
+    border-color: var(--warning);
+    color: var(--warning);
+}
+
+.admin-page button.admin-action-delete:hover:not(:disabled) {
+    background-color: var(--danger-soft);
+    border-color: var(--danger);
+    color: var(--danger);
+}
+
 .brand {
     color: var(--ink);
     font-size: 1.1rem;
     font-weight: 750;
     letter-spacing: -0.03em;
+}
+
+@media (max-width: 640px) {
+    .admin-top {
+        gap: 0.75rem;
+        padding-inline: 1rem;
+    }
+
+    .admin-top-links {
+        gap: 0.6rem;
+    }
+
+    .admin-logout {
+        padding: 0.65rem 0.85rem;
+    }
 }
 
 main {
@@ -679,13 +758,18 @@ button.calendar-day.selected {
     margin-bottom: 1.25rem;
   }
 
-.booking-sort-select {
+.booking-sort-select,
+.admin-filter-select {
     appearance: none;
     padding-right: 3.25rem !important;
     background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='20' height='20' viewBox='0 0 24 24' fill='none' stroke='%23172a35' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m6 9 6 6 6-6'/%3E%3C/svg%3E");
     background-repeat: no-repeat;
     background-position: right 1.1rem center;
     background-size: 1rem;
+}
+
+.admin-page .admin-filter-select {
+    background-position: right 1.5rem center;
 }
 
   input:not([type="checkbox"]):not([type="radio"]),
